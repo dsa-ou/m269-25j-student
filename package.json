@@ -55,7 +55,8 @@
         "watch:labextension": "jupyter labextension watch ."
     },
     "dependencies": {
-        "@jupyterlab/application": "^4.0.0"
+        "@jupyterlab/application": "^4.0.0",
+        "@jupyterlab/notebook": "4.4.2"
     },
     "devDependencies": {
         "@jupyterlab/builder": "^4.0.0",
@@ -78,7 +79,7 @@
         "stylelint-config-standard": "^34.0.0",
         "stylelint-csstree-validator": "^3.0.0",
         "stylelint-prettier": "^4.0.0",
-        "typescript": "~5.8.0",
+        "typescript": "5.3.3",
         "yjs": "^13.5.0"
     },
     "sideEffects": [
