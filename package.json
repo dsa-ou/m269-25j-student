@@ -1,6 +1,6 @@
 {
     "name": "m269-25j-student",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "An extension for OU Students studying M269 in 25J",
     "keywords": [
         "jupyter",
